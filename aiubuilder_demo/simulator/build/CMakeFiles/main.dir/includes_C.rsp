@@ -1,0 +1,1 @@
+-IC:/ConvergedBaseStation/demo/aiubuilder_demo/simulator -IC:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/../ui_builder -IC:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lvgl -IC:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/freetype/include -IC:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/freetype/include/freetype

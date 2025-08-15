@@ -1,0 +1,3 @@
+C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/build/CMakeFiles/main.dir
+C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/build/CMakeFiles/edit_cache.dir
+C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/build/CMakeFiles/rebuild_cache.dir

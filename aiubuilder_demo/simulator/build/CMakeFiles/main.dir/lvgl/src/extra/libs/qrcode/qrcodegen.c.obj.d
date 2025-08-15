@@ -1,0 +1,30 @@
+CMakeFiles/main.dir/lvgl/src/extra/libs/qrcode/qrcodegen.c.obj: \
+ C:\ConvergedBaseStation\demo\aiubuilder_demo\simulator\lvgl\src\extra\libs\qrcode\qrcodegen.c \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed/limits.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/lib/gcc/x86_64-w64-mingw32/8.1.0/include-fixed/syslimits.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/limits.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/crtdefs.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/_mingw.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/_mingw_mac.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/vadefs.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/sdks/_mingw_directx.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/stdlib.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/malloc.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/string.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/sec_api/string_s.h \
+ C:\ConvergedBaseStation\demo\aiubuilder_demo\simulator\lvgl\src\extra\libs\qrcode\qrcodegen.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/lib/gcc/x86_64-w64-mingw32/8.1.0/include/stdbool.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/lib/gcc/x86_64-w64-mingw32/8.1.0/include/stddef.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/stddef.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/lib/gcc/x86_64-w64-mingw32/8.1.0/include/stdint.h \
+ C:/Qt/AiBuilder/setup/AiUIBuilder/tool/mingw/x86_64-w64-mingw32/include/stdint.h \
+ C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lvgl/src/misc/lv_assert.h \
+ C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lvgl/src/lv_conf_internal.h \
+ C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lvgl/src/lv_conf_kconfig.h \
+ C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lv_conf.h \
+ C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lvgl/src/misc/lv_log.h \
+ C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lvgl/src/misc/lv_types.h \
+ C:/ConvergedBaseStation/demo/aiubuilder_demo/simulator/lvgl/src/misc/lv_mem.h

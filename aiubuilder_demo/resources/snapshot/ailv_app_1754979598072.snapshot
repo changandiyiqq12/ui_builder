@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ailv-app>
+  <Screen id="1754898818833" name="screen" index="0" is-default="1">
+    <Normal>
+      <name>screen</name>
+      <scrollbar-mode>3</scrollbar-mode>
+      <flag></flag>
+    </Normal>
+    <Animate>
+      <use-anim>0</use-anim>
+    </Animate>
+    <Attribute/>
+    <Style>
+      <Part value="0" name="Main">
+        <State value="0" name="Default">
+          <bg-color>#ffffff</bg-color>
+          <bg-opa>0</bg-opa>
+          <bg-img-opa>255</bg-img-opa>
+          <bg-img-recolor>#000000</bg-img-recolor>
+          <bg-img-recolor-opa>0</bg-img-recolor-opa>
+        </State>
+      </Part>
+    </Style>
+    <Event/>
+    <Widgets>
+      <Widget type="5" is-hidden="0" id="1754898986806" name="image_1" index="0">
+        <Normal>
+          <name>image_1</name>
+          <postion>40,29</postion>
+          <size>405,218</size>
+          <scrollbar-mode>3</scrollbar-mode>
+          <flag></flag>
+        </Normal>
+        <Animate>
+          <use-anim>0</use-anim>
+        </Animate>
+        <Attribute>
+          <src>1.png</src>
+          <center-x>50</center-x>
+          <center-y>50</center-y>
+          <rotate>0</rotate>
+          <format>1</format>
+          <opacity>255</opacity>
+        </Attribute>
+        <Style>
+          <Part value="0" name="Main">
+            <State value="0" name="Default">
+              <img-recolor>#000000</img-recolor>
+              <img-recolor-opa>0</img-recolor-opa>
+            </State>
+          </Part>
+        </Style>
+        <Event/>
+      </Widget>
+      <Widget type="2" is-hidden="0" id="1754899119123" name="btn_1" index="1">
+        <Normal>
+          <name>btn_1</name>
+          <postion>198,59</postion>
+          <size>87,43</size>
+          <scrollbar-mode>3</scrollbar-mode>
+          <flag></flag>
+        </Normal>
+        <Animate>
+          <use-anim>0</use-anim>
+        </Animate>
+        <Attribute>
+          <text>click</text>
+        </Attribute>
+        <Style>
+          <Part value="0" name="Main">
+            <State value="0" name="Default">
+              <bg-color>#ffaaff</bg-color>
+              <bg-opa>255</bg-opa>
+              <bg-img-opa>255</bg-img-opa>
+              <bg-img-recolor>#000000</bg-img-recolor>
+              <bg-img-recolor-opa>0</bg-img-recolor-opa>
+              <text-color>#ffffff</text-color>
+              <text-align>2</text-align>
+              <border-color>#000000</border-color>
+              <border-opa>255</border-opa>
+              <border-width>0</border-width>
+              <radius>13</radius>
+              <shadow-color>#9e9e9e</shadow-color>
+              <shadow-opa>127</shadow-opa>
+              <shadow-ofs-x>0</shadow-ofs-x>
+              <shadow-ofs-y>2</shadow-ofs-y>
+              <shadow-spread>0</shadow-spread>
+              <shadow-width>2</shadow-width>
+            </State>
+            <State value="2" name="Focused">
+              <bg-color>#2196f3</bg-color>
+              <bg-opa>255</bg-opa>
+              <bg-img-opa>255</bg-img-opa>
+              <bg-img-recolor>#000000</bg-img-recolor>
+              <bg-img-recolor-opa>0</bg-img-recolor-opa>
+              <text-color>#ffffff</text-color>
+              <text-align>2</text-align>
+              <border-color>#000000</border-color>
+              <border-opa>255</border-opa>
+              <border-width>0</border-width>
+              <radius>13</radius>
+              <shadow-color>#9e9e9e</shadow-color>
+              <shadow-opa>127</shadow-opa>
+              <shadow-ofs-x>0</shadow-ofs-x>
+              <shadow-ofs-y>2</shadow-ofs-y>
+              <shadow-spread>0</shadow-spread>
+              <shadow-width>2</shadow-width>
+            </State>
+            <State value="32" name="Pressed">
+              <bg-color>#2196f3</bg-color>
+              <bg-opa>255</bg-opa>
+              <bg-img-opa>255</bg-img-opa>
+              <bg-img-recolor>#000000</bg-img-recolor>
+              <bg-img-recolor-opa>0</bg-img-recolor-opa>
+              <text-color>#ffffff</text-color>
+              <text-align>2</text-align>
+              <border-color>#000000</border-color>
+              <border-opa>255</border-opa>
+              <border-width>0</border-width>
+              <radius>13</radius>
+              <shadow-color>#9e9e9e</shadow-color>
+              <shadow-opa>127</shadow-opa>
+              <shadow-ofs-x>0</shadow-ofs-x>
+              <shadow-ofs-y>2</shadow-ofs-y>
+              <shadow-spread>0</shadow-spread>
+              <shadow-width>2</shadow-width>
+            </State>
+            <State value="1" name="Checked">
+              <bg-color>#2196f3</bg-color>
+              <bg-opa>255</bg-opa>
+              <bg-img-opa>255</bg-img-opa>
+              <bg-img-recolor>#000000</bg-img-recolor>
+              <bg-img-recolor-opa>0</bg-img-recolor-opa>
+              <text-color>#ffffff</text-color>
+              <text-align>2</text-align>
+              <border-color>#000000</border-color>
+              <border-opa>255</border-opa>
+              <border-width>0</border-width>
+              <radius>13</radius>
+              <shadow-color>#9e9e9e</shadow-color>
+              <shadow-opa>127</shadow-opa>
+              <shadow-ofs-x>0</shadow-ofs-x>
+              <shadow-ofs-y>2</shadow-ofs-y>
+              <shadow-spread>0</shadow-spread>
+              <shadow-width>2</shadow-width>
+            </State>
+            <State value="128" name="Disabled">
+              <bg-color>#2196f3</bg-color>
+              <bg-opa>255</bg-opa>
+              <bg-img-opa>255</bg-img-opa>
+              <bg-img-recolor>#000000</bg-img-recolor>
+              <bg-img-recolor-opa>0</bg-img-recolor-opa>
+              <text-color>#ffffff</text-color>
+              <text-align>2</text-align>
+              <border-color>#000000</border-color>
+              <border-opa>255</border-opa>
+              <border-width>0</border-width>
+              <radius>13</radius>
+              <shadow-color>#9e9e9e</shadow-color>
+              <shadow-opa>127</shadow-opa>
+              <shadow-ofs-x>0</shadow-ofs-x>
+              <shadow-ofs-y>2</shadow-ofs-y>
+              <shadow-spread>0</shadow-spread>
+              <shadow-width>2</shadow-width>
+            </State>
+          </Part>
+        </Style>
+        <Event/>
+      </Widget>
+    </Widgets>
+  </Screen>
+</ailv-app>
